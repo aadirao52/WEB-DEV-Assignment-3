@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name | Full Stack Developer</title>
+  <meta name="description" content="Personal portfolio of Your Name, a full stack developer.">
+
+  <!-- Google Fonts: Sora (headings) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER (Flexbox: logo + nav) ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">YN<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO (Flexbox: text left, image right) ============ -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-greeting">Hi, I'm Your Name</p>
+          <h1>I build fast, reliable <span class="color-shift">Full Stack Developer</span> projects.</h1>
+          <p class="hero-sub">
+            I design and ship web apps from database to interface, with a focus on clean code
+            and layouts that work on every screen.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View my projects</a>
+            <a href="#contact" class="btn btn-outline">Contact me</a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <!-- Replace this SVG with: <img src="profile.jpg" alt="Your Name"> -->
+          <div class="avatar" role="img" aria-label="Profile picture placeholder">
+            <svg viewBox="0 0 120 120" aria-hidden="true">
+              <circle cx="60" cy="46" r="22" fill="currentColor"/>
+              <path d="M16 112c0-26 20-42 44-42s44 16 44 42z" fill="currentColor"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <div class="container about-inner">
+        <h2>About me</h2>
+        <div class="about-copy">
+          <p>
+            I'm a B.Tech Computer Science student who enjoys turning ideas into working products.
+            I started with HTML and CSS, then moved into JavaScript, Node.js and databases, and I
+            now build complete web applications on my own.
+          </p>
+          <p>
+            I care about readable code, accessible interfaces and layouts that adapt from a small
+            phone to a wide monitor. When I'm not coding, I'm usually solving problems on coding
+            platforms or contributing to small open-source projects.
+          </p>
+          <ul class="facts">
+            <li><strong>Education:</strong> B.Tech, Computer Science</li>
+            <li><strong>Focus:</strong> Web development</li>
+            <li><strong>Location:</strong> Punjab, India</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS (CSS Grid cards) ============ -->
+    <section id="skills" class="section section-tint">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="card-grid">
+          <article class="card">
+            <h3>HTML5</h3>
+            <p>Semantic markup, forms and accessible page structure.</p>
+          </article>
+          <article class="card">
+            <h3>CSS3</h3>
+            <p>Flexbox, Grid, animations and responsive design.</p>
+          </article>
+          <article class="card">
+            <h3>JavaScript</h3>
+            <p>ES6+, DOM manipulation, async code and fetch APIs.</p>
+          </article>
+          <article class="card">
+            <h3>React</h3>
+            <p>Components, hooks and state management.</p>
+          </article>
+          <article class="card">
+            <h3>Node.js &amp; Express</h3>
+            <p>REST APIs, routing and middleware.</p>
+          </article>
+          <article class="card">
+            <h3>Databases</h3>
+            <p>MongoDB and MySQL: schema design and queries.</p>
+          </article>
+          <article class="card">
+            <h3>Git &amp; GitHub</h3>
+            <p>Version control, branching and pull requests.</p>
+          </article>
+          <article class="card">
+            <h3>Problem solving</h3>
+            <p>Data structures and algorithms in C++ and Python.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS (CSS Grid cards) ============ -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="card-grid card-grid-projects">
+          <article class="card project-card">
+            <div class="project-thumb thumb-a" aria-hidden="true">&lt;/&gt;</div>
+            <h3>Task Manager App</h3>
+            <p>A full stack to-do app with user login, task categories and deadlines. Built with React, Express and MongoDB.</p>
+            <a href="#" class="card-link">View on GitHub</a>
+          </article>
+          <article class="card project-card">
+            <div class="project-thumb thumb-b" aria-hidden="true">{ }</div>
+            <h3>Weather Dashboard</h3>
+            <p>Shows a five-day forecast for any city using a public weather API, with a clean responsive layout.</p>
+            <a href="#" class="card-link">View on GitHub</a>
+          </article>
+          <article class="card project-card">
+            <div class="project-thumb thumb-c" aria-hidden="true">#</div>
+            <h3>Blog Platform</h3>
+            <p>A multi-user blog where people can write, edit and comment on posts. Includes a Markdown editor.</p>
+            <a href="#" class="card-link">View on GitHub</a>
+          </article>
+          <article class="card project-card">
+            <div class="project-thumb thumb-d" aria-hidden="true">$</div>
+            <h3>Expense Tracker</h3>
+            <p>Track income and spending with charts that summarise each month. Data is stored in the browser.</p>
+            <a href="#" class="card-link">View on GitHub</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section section-tint">
+      <div class="container contact-inner">
+        <div class="contact-intro">
+          <h2>Contact</h2>
+          <p>Have a project in mind or want to say hello? Send a message and I'll reply within two days.</p>
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="How can I help?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send message</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER (Flexbox) ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Your Name. All rights reserved.</p>
+      <ul class="footer-links">
+        <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="#home">Back to top</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>
